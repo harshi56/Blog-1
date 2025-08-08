@@ -1,0 +1,110 @@
+/* *{
+    background-color: #f0f4f9;
+    background-color: #cfe3fa;
+} */
+/* .body{
+    background-color: #f0f4f9;
+} */
+.sec-1{
+    /* background-color: ; */
+    /* background-color: #f0f4f9; */
+    display: flex;
+    flex-direction: row;
+    padding: 1%;
+     
+}
+.box-1{
+    margin: auto;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    padding: 2% 2% 1% 2%;
+    margin-top: 4%;
+    height: 340px;
+    width: 890px;
+}
+/* .info img{
+    width: 30%;
+} */
+.info h1{
+    font-size: 42px;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    font-weight: 100;
+}
+.info p{
+    font-size: 17px;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    margin-right: 25%;
+}
+.for{
+    margin-left: -9%;
+}
+.for form input{
+    margin-top: 21%;
+    border-radius: 8px;
+    height: 50px;
+
+}
+.for h5{
+    margin-top: 2.7%;
+    font-size: 15px;
+    color: #6fa6e9;
+}
+.for p{
+    margin-top: 9%;
+}
+.last{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    /* align-items: right; */
+}
+.last button{
+    background-color:#0b57d0;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    margin-right: 3%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 3% 4% 3% 5%;
+    font-weight: bold;
+    width: 19%;
+    /* height: 15%; */
+    font-size: 16px;
+}
+.last h6{
+    font-size: 15px;
+    margin-right: 11%;
+    color: #6fa6e9;
+}
+.s{
+    display:flex;
+    flex-direction: row;
+    margin-top: 1%;
+}
+.hap{
+    display:flex ;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.hap small{
+    margin-left: 20%;
+    border:1px ;
+    color: rgb(51, 50, 50);
+}
+.s1{
+    margin-left: 16.5%;
+    margin-right: 44%;
+    color: #b5b8bc;
+}
+
+
+
+
